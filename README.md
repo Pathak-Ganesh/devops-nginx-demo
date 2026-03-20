@@ -1,0 +1,6 @@
+Devops NGINX Demo
+Intro : This project will hep you to install NGINX to linus
+Steps   1
+Step 2
+steps3 
+
